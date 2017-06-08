@@ -7,3 +7,4 @@ Welcome to the maracker wiki!
 * [Lint and validate Dockerfiles' metadata based on a defined schema in JSON](https://github.com/projectatomic/dockerfile_lint/)
 * [Setting up PostreSQL Databases in Travis](https://docs.travis-ci.com/user/database-setup/#PostgreSQL)
 * [Using fixtures in unit tests with Django](http://django-testing-docs.readthedocs.io/en/latest/fixtures.html)
+* [Hints for dockerization](https://stackoverflow.com/questions/44424170/how-to-share-sock-file-between-nginx-docker-and-uwsgi-docker/44426095#44426095)
