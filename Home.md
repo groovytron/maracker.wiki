@@ -10,3 +10,4 @@ Welcome to the maracker wiki!
 * [Hints for dockerization](https://stackoverflow.com/questions/44424170/how-to-share-sock-file-between-nginx-docker-and-uwsgi-docker/44426095#44426095)
 * [Available HTTP status codes wit their explainations](http://www.restapitutorial.com/httpstatuscodes.html)
 * [Django database backups and restoring](https://coderwall.com/p/mvsoyg/django-dumpdata-and-loaddata)
+* [Docker and the Zombie process problem](https://blog.phusion.nl/2015/01/20/docker-and-the-pid-1-zombie-reaping-problem/)
