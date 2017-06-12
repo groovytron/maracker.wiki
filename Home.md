@@ -11,3 +11,4 @@ Welcome to the maracker wiki!
 * [Available HTTP status codes wit their explainations](http://www.restapitutorial.com/httpstatuscodes.html)
 * [Django database backups and restoring](https://coderwall.com/p/mvsoyg/django-dumpdata-and-loaddata)
 * [Docker and the Zombie process problem](https://blog.phusion.nl/2015/01/20/docker-and-the-pid-1-zombie-reaping-problem/)
+* [Signals possible to send to `uwsgi`](http://uwsgi-docs.readthedocs.io/en/latest/Management.html#signals-for-controlling-uwsgi)
