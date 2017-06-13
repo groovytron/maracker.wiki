@@ -13,4 +13,4 @@ Welcome to the maracker wiki!
 * [Docker and the Zombie process problem](https://blog.phusion.nl/2015/01/20/docker-and-the-pid-1-zombie-reaping-problem/)
 * [Signals possible to send to `uwsgi`](http://uwsgi-docs.readthedocs.io/en/latest/Management.html#signals-for-controlling-uwsgi)
 * [skopeo: extract a Docker image's metadata (private repos are supported)](https://github.com/projectatomic/skopeo)
-* [Django REST Recursive JSON serialization for relationships](https://stackoverflow.com/a/24816791)
+* [Django REST recursive JSON serialization for relationships](https://stackoverflow.com/a/24816791)
