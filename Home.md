@@ -11,6 +11,7 @@ Welcome to the maracker wiki!
 * [Available HTTP status codes wit their explainations](http://www.restapitutorial.com/httpstatuscodes.html)
 * [Django database backups and restoring](https://coderwall.com/p/mvsoyg/django-dumpdata-and-loaddata)
 * [Docker and the Zombie process problem](https://blog.phusion.nl/2015/01/20/docker-and-the-pid-1-zombie-reaping-problem/)
+* [Signals possible to send to `uwsgi`](http://uwsgi-docs.readthedocs.io/en/latest/Management.html#signals-for-controlling-uwsgi)
 
 # Links for the state of art
 
@@ -19,6 +20,5 @@ Welcome to the maracker wiki!
 * [BIDS apps: Improving ease of use, accessibility, and reproducibility of neuroimaging data analysis methods](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005209)
 * [CBRAIN: ruby framework to deploy a HPC cluster](https://github.com/aces/cbrain)
 * [Boutiques: an application-sharing system based on Linux containers.](http://www.frontiersin.org/10.3389/conf.fnins.2015.91.00012/event_abstract?sname=Neuroinformatics_2015)
-* [Signals possible to send to `uwsgi`](http://uwsgi-docs.readthedocs.io/en/latest/Management.html#signals-for-controlling-uwsgi)
 * [skopeo: extract a Docker image's metadata (private repos are supported)](https://github.com/projectatomic/skopeo)
 * [Django REST recursive JSON serialization for relationships](https://stackoverflow.com/a/24816791)
