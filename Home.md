@@ -24,3 +24,7 @@ Welcome to the maracker wiki!
 * [skopeo: extract a Docker image's metadata (private repos are supported)](https://github.com/projectatomic/skopeo)
 * [Django REST recursive JSON serialization for relationships](https://stackoverflow.com/a/24816791)
 * [Django REST remap serializers data keys](https://github.com/encode/django-rest-framework/issues/967)
+
+# Final problems
+
+* [Get Marathon deployments' IP and port with Mesos-DNS](http://cloudgeekz.com/835/connecting-to-a-service-deployed-using-marathon-framework.html)
