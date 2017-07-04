@@ -28,3 +28,4 @@ Welcome to the maracker wiki!
 # Final problems
 
 * [Get Marathon deployments' IP and port with Mesos-DNS](http://cloudgeekz.com/835/connecting-to-a-service-deployed-using-marathon-framework.html)
+* [Metronome is the replacement of Chronos](https://groups.google.com/a/dcos.io/forum/#!topic/users/s4289dyamVw)
