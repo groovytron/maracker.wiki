@@ -13,6 +13,10 @@ Welcome to the maracker wiki!
 * [Docker and the Zombie process problem](https://blog.phusion.nl/2015/01/20/docker-and-the-pid-1-zombie-reaping-problem/)
 * [Signals possible to send to `uwsgi`](http://uwsgi-docs.readthedocs.io/en/latest/Management.html#signals-for-controlling-uwsgi)
 * [Mesos Marathon docker-compose](https://github.com/uzyexe/mesos-marathon-demo)
+* [skopeo: extract a Docker image's metadata (private repos are supported)](https://github.com/projectatomic/skopeo)
+* [Django REST recursive JSON serialization for relationships](https://stackoverflow.com/a/24816791)
+* [Django REST remap serializers data keys](https://github.com/encode/django-rest-framework/issues/967)
+
 
 # Links for the state of art
 
@@ -21,9 +25,6 @@ Welcome to the maracker wiki!
 * [BIDS apps: Improving ease of use, accessibility, and reproducibility of neuroimaging data analysis methods](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005209)
 * [CBRAIN: ruby framework to deploy a HPC cluster](https://github.com/aces/cbrain)
 * [Boutiques: an application-sharing system based on Linux containers.](http://www.frontiersin.org/10.3389/conf.fnins.2015.91.00012/event_abstract?sname=Neuroinformatics_2015)
-* [skopeo: extract a Docker image's metadata (private repos are supported)](https://github.com/projectatomic/skopeo)
-* [Django REST recursive JSON serialization for relationships](https://stackoverflow.com/a/24816791)
-* [Django REST remap serializers data keys](https://github.com/encode/django-rest-framework/issues/967)
 
 # Mesos in general
 
